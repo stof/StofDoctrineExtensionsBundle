@@ -100,8 +100,9 @@ the asked language. If you don't provide it explicitly, it will default to
     .. code-block:: xml
 
         <!-- app/config/config.xml -->
-        <!-- (or config/packages/stof_doctrine_extensions.yaml) -->
-        <container xmlns:stof-doctrine-extensions="http://example.org/schema/dic/stof_doctrine_extensions">
+        <!-- (or config/packages/stof_doctrine_extensions.xml) -->
+        <container xmlns="http://symfony.com/schema/dic/services"
+                   xmlns:stof-doctrine-extensions="http://example.org/schema/dic/stof_doctrine_extensions">
             <stof-doctrine-extensions:config default-locale="en_US">
                 <stof-doctrine-extensions:orm>
                     <stof-doctrine-extensions:entity-manager id="default" />
@@ -145,8 +146,9 @@ manager, declare the extensions you want to enable:
     .. code-block:: xml
 
         <!-- app/config/config.xml -->
-        <!-- (or config/packages/stof_doctrine_extensions.yaml) -->
-        <container xmlns:stof-doctrine_extensions="http://example.org/schema/dic/stof_doctrine_extensions">
+        <!-- (or config/packages/stof_doctrine_extensions.xml) -->
+        <container xmlns="http://symfony.com/schema/dic/services"
+                   xmlns:stof-doctrine-extensions="http://example.org/schema/dic/stof_doctrine_extensions">
             <stof-doctrine-extensions:config default-locale="en_US">
                 <stof-doctrine-extensions:orm>
                     <stof-doctrine-extensions:entity-manager
