@@ -28,8 +28,9 @@ configuration.
     .. code-block:: xml
 
         <!-- app/config/config.xml -->
-        <!-- (or config/packages/stof_doctrine_extensions.yaml if you use Flex) -->
-        <container xmlns:stof-doctrine_extensions="http://example.org/schema/dic/stof_doctrine_extensions">
+        <!-- (or config/packages/stof_doctrine_extensions.xml if you use Flex) -->
+        <container xmlns="http://symfony.com/schema/dic/services"
+                   xmlns:stof-doctrine-extensions="http://example.org/schema/dic/stof_doctrine_extensions">
             <stof-doctrine-extensions:config>
                 <stof-doctrine-extensions:class
                     tree="MyBundle\TreeListener"
